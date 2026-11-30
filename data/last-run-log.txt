@@ -1,77 +1,77 @@
-2026-11-30T07:30+00:00 UTC
-[07:29:48]   0 matches  Google News  (0 items read)
-[07:29:48]   0 matches  Google News  (0 items read)
-[07:29:48]   0 matches  Google News  (0 items read)
-[07:29:48]   0 matches  Google News  (0 items read)
-[07:29:48]   0 matches  Google News  (0 items read)
-[07:29:49]   0 matches  Google News  (0 items read)
-[07:29:49]   0 matches  Google News  (0 items read)
-[07:29:49]   0 matches  Google News  (0 items read)
-[07:29:49]   0 matches  Google News  (1 items read)
-[07:29:49]   0 matches  Google News  (1 items read)
-[07:29:50]   0 matches  Google News  (0 items read)
-[07:29:50]   0 matches  Google News  (0 items read)
-[07:29:50]   0 matches  Google News  (0 items read)
-[07:29:50]   0 matches  Google News  (0 items read)
-[07:29:50]   0 matches  Google News  (0 items read)
-[07:29:51]   0 matches  Google News  (0 items read)
-[07:29:51]   0 matches  Google News  (0 items read)
-[07:29:51]   0 matches  Google News  (0 items read)
-[07:29:51]   0 matches  County sweep – Butler  (0 items read)
-[07:29:51]   0 matches  County sweep – Carroll  (0 items read)
-[07:29:52]   0 matches  County sweep – Champaign  (0 items read)
-[07:29:52]   0 matches  County sweep – Clark  (0 items read)
-[07:29:52]   0 matches  County sweep – Clermont  (0 items read)
-[07:29:52]   0 matches  County sweep – Clinton  (0 items read)
-[07:29:52]   0 matches  County sweep – Columbiana  (0 items read)
-[07:29:53]   0 matches  County sweep – Coshocton  (1 items read)
-[07:29:53]   1 matches  City of Dayton – Bid Postings  (50 items read)
-[07:29:54]   0 matches  City of Beavercreek – Bid RSS  (50 items read)
-[07:29:54]   0 matches  Beavercreek Township – Bid RSS  (50 items read)
-[07:29:54]   ERR  Reddit search: HTTP Error 404: Not Found
-[07:29:55]   0 matches  Clark County – Bid RSS  (50 items read)
-[07:29:55]   ERR  Dayton Daily News – Legal Notice to Bid: HTTP Error 503: Service Temporarily Unavailable
-[07:29:55]   ERR  Springfield News-Sun – Legal Notice to Bid: HTTP Error 503: Service Temporarily Unavailable
-[07:29:56]   0 matches  Public Notices Ohio (statewide)
-[07:29:57]  17 matches  BidBanana – Ohio fleet vehicles
-[07:29:57]   0 matches  City of Cleveland – Invitations to Bid
-[07:29:58]   0 matches  City of Dayton – Bids page
-[07:29:58]   0 matches  Milan Township
-[07:29:58]   3 matches  York Township (Fulton Co.)
-[07:29:58]   2 matches  Island Creek Township
-[07:29:59]   ERR  West Chester Township: HTTP Error 403: Forbidden
-[07:30:00]   0 matches  Springfield Township (Lucas Co.)
-[07:30:00]   0 matches  Providence Township
-[07:30:01]   0 matches  Painesville Township
-[07:30:01]   0 matches  Claridon Township
-[07:30:03]   0 matches  Stokes Township
-[07:30:04]   0 matches  Prairie Township
-[07:30:06]   0 matches  Jackson Township (Montgomery Co.)
-[07:30:06]   0 matches  Liberty Township (Licking Co.)
-[07:30:06]   0 matches  Toledo Legal News – Notices to Bid
-[07:30:06]   0 matches  The Daily Standard (Celina) – Bid notices
-[07:30:06]   0 matches  Mount Vernon News – Public notices
-[07:30:07]   0 matches  City of Mentor
-[07:30:08]  24 matches  City of Lima – Purchasing
-[07:30:08]   0 matches  City of Beavercreek – Bids
-[07:30:09]   0 matches  Beavercreek Township – Bids
-[07:30:10]   0 matches  Randolph Township (Portage Co.)
-[07:30:10]   2 matches  Jackson Township (Franklin Co.)
-[07:30:10]   0 matches  Huron County Engineer – Bids
-[07:30:10]   0 matches  Jackson County – Bids
-[07:30:11]   7 matches  Allen County Commissioners – Legal notices
-[07:30:11]   0 matches  Franklin County – Bids
-[07:30:11]  41 matches  NoticeRegistry – Ohio truck notices
-[07:30:12]   0 matches  NoticeRegistry – Ohio bid notices
-[07:30:13]   0 matches  Ohio Township Association – For Sale
-[07:30:14]   0 matches  Clark County – Bids
-[07:30:14]   0 matches  Fairfield County – Bids
-[07:30:18]   0 matches  Harrison County Engineer – Bids
-[07:30:20]   0 matches  City of Troy – Bid Express
-[07:30:22]   7 matches  Ohio Turnpike – Bid invitations
-[07:30:22]   ERR  Montgomery County – Bids: HTTP Error 403: Forbidden
-[07:30:23] 156 matches  Cincinnati – Business opportunities
-[07:30:24]   3 matches  BidBanana – Ohio (all)
-[07:30:25]   portals: read 0 of 1 OpenGov/Bonfire agencies
-[07:30:25]   0 matches  OpenGov / Bonfire portals
-[07:30:25] Done: 0 new, 47 total, 5 source errors
+2026-11-30T09:09+00:00 UTC
+[09:05:25]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:05:32]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:05:37]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:05:45]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:05:55]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:06:01]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:06:11]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:06:18]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:06:24]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:06:31]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:06:36]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:06:44]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:06:53]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:07:03]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:07:12]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:07:21]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:07:31]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:07:37]   ERR  Google News: HTTP Error 503: Service Unavailable
+[09:07:44]   ERR  County sweep – Crawford: HTTP Error 503: Service Unavailable
+[09:07:53]   ERR  County sweep – Cuyahoga: HTTP Error 503: Service Unavailable
+[09:08:00]   ERR  County sweep – Darke: HTTP Error 503: Service Unavailable
+[09:08:07]   ERR  County sweep – Defiance: HTTP Error 503: Service Unavailable
+[09:08:14]   ERR  County sweep – Delaware: HTTP Error 503: Service Unavailable
+[09:08:24]   ERR  County sweep – Erie: HTTP Error 503: Service Unavailable
+[09:08:29]   ERR  County sweep – Fairfield: HTTP Error 503: Service Unavailable
+[09:08:35]   ERR  County sweep – Fayette: HTTP Error 503: Service Unavailable
+[09:08:35]   1 matches  City of Dayton – Bid Postings  (50 items read)
+[09:08:36]   0 matches  City of Beavercreek – Bid RSS  (50 items read)
+[09:08:36]   0 matches  Beavercreek Township – Bid RSS  (50 items read)
+[09:08:36]   ERR  Reddit search: HTTP Error 404: Not Found
+[09:08:37]   0 matches  Clark County – Bid RSS  (50 items read)
+[09:08:37]   ERR  Dayton Daily News – Legal Notice to Bid: HTTP Error 503: Service Temporarily Unavailable
+[09:08:37]   ERR  Springfield News-Sun – Legal Notice to Bid: HTTP Error 503: Service Temporarily Unavailable
+[09:08:38]   0 matches  Public Notices Ohio (statewide)
+[09:08:38]  17 matches  BidBanana – Ohio fleet vehicles
+[09:08:38]   0 matches  City of Cleveland – Invitations to Bid
+[09:08:39]   0 matches  City of Dayton – Bids page
+[09:08:39]   0 matches  Milan Township
+[09:08:39]   3 matches  York Township (Fulton Co.)
+[09:08:39]   2 matches  Island Creek Township
+[09:08:39]   ERR  West Chester Township: HTTP Error 403: Forbidden
+[09:08:39]   0 matches  Springfield Township (Lucas Co.)
+[09:08:39]   0 matches  Providence Township
+[09:08:40]   0 matches  Painesville Township
+[09:08:40]   0 matches  Claridon Township
+[09:08:42]   0 matches  Stokes Township
+[09:08:43]   0 matches  Prairie Township
+[09:08:45]   0 matches  Jackson Township (Montgomery Co.)
+[09:08:45]   0 matches  Liberty Township (Licking Co.)
+[09:08:46]   0 matches  Toledo Legal News – Notices to Bid
+[09:08:46]   0 matches  The Daily Standard (Celina) – Bid notices
+[09:08:46]   0 matches  Mount Vernon News – Public notices
+[09:08:46]   0 matches  City of Mentor
+[09:08:47]  24 matches  City of Lima – Purchasing
+[09:08:47]   0 matches  City of Beavercreek – Bids
+[09:08:48]   0 matches  Beavercreek Township – Bids
+[09:08:48]   0 matches  Randolph Township (Portage Co.)
+[09:08:49]   2 matches  Jackson Township (Franklin Co.)
+[09:08:49]   0 matches  Huron County Engineer – Bids
+[09:08:49]   0 matches  Jackson County – Bids
+[09:08:49]   7 matches  Allen County Commissioners – Legal notices
+[09:08:49]   0 matches  Franklin County – Bids
+[09:08:50]  41 matches  NoticeRegistry – Ohio truck notices
+[09:08:50]   0 matches  NoticeRegistry – Ohio bid notices
+[09:08:51]   0 matches  Ohio Township Association – For Sale
+[09:08:52]   0 matches  Clark County – Bids
+[09:08:52]   0 matches  Fairfield County – Bids
+[09:08:54]   0 matches  Harrison County Engineer – Bids
+[09:08:55]   0 matches  City of Troy – Bid Express
+[09:09:00]   7 matches  Ohio Turnpike – Bid invitations
+[09:09:00]   ERR  Montgomery County – Bids: HTTP Error 403: Forbidden
+[09:09:01] 156 matches  Cincinnati – Business opportunities
+[09:09:02]   3 matches  BidBanana – Ohio (all)
+[09:09:02]   portals: read 0 of 1 OpenGov/Bonfire agencies
+[09:09:02]   0 matches  OpenGov / Bonfire portals
+[09:09:02] Done: 0 new, 47 total, 31 source errors

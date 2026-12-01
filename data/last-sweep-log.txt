@@ -1,5 +1,5 @@
-2026-11-30T05:12+00:00 UTC
-[05:12:56]   watched 2589 pages (1017 changed, 131 unreachable) of 2589 pages on 1653 agency sites
-[05:12:56]   statewide sweep finished in 163 s
-[05:12:56]   1 matches  Agency websites (statewide)
-[05:12:56] Done: 0 new, 47 total, 0 source errors
+2026-12-01T06:08+00:00 UTC
+[06:08:24]   watched 2589 pages (1042 changed, 198 unreachable) of 2589 pages on 1653 agency sites
+[06:08:24]   statewide sweep finished in 149 s
+[06:08:24]   1 matches  Agency websites (statewide)
+[06:08:24] Done: 0 new, 48 total, 0 source errors

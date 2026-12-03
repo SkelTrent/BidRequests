@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-03T14:03+00:00",
-  "sources": 107,
-  "errors": 6,
-  "newThisRun": 0
+  "lastChecked": "2026-12-03T16:35+00:00",
+  "sources": 73,
+  "errors": 5,
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -820,6 +820,22 @@
    "auto": true,
    "id": "48012796798ec5",
    "firstSeen": "2026-12-02T16:05+00:00"
+  },
+  {
+   "agency": "Cuyahoga County",
+   "level": "county",
+   "county": "Cuyahoga",
+   "kind": "purchase",
+   "category": "pickup",
+   "title": "CCSD K9 Vehicle Buildouts",
+   "summary": "mixed‑type, year‑round residential… Cuyahoga County·OhioCCSD K9 Vehicle Buildouts Closes in 4 daysInvitation for BidSecurity ServicesView details The County is seeking a vendor to outfit four 2026 Chevrolet Equinox police vehicles with K‑9 safety cages, climate‑control fans, heat…",
+   "dueDate": "2027-01-05",
+   "source": "BidBanana – Ohio (all)",
+   "url": "https://bidbanana.com/bid/9b98OxQ5U6J8wL8lhuQX",
+   "foundDate": "2026-12-03",
+   "auto": true,
+   "id": "05389f8e9cb552",
+   "firstSeen": "2026-12-03T16:35+00:00"
   }
  ]
 }

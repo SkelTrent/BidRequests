@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-04T18:38+00:00",
-  "sources": 107,
+  "lastChecked": "2026-12-04T19:49+00:00",
+  "sources": 73,
   "errors": 5,
-  "newThisRun": 0
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -851,6 +851,22 @@
    "unconfirmedLocation": true,
    "id": "9ffa3e2409e9d5",
    "firstSeen": "2026-12-03T18:38+00:00"
+  },
+  {
+   "level": "other",
+   "county": "Vinton",
+   "kind": "purchase",
+   "category": "pickup",
+   "title": "Fetterman mocks Van Hollen for failed Democratic leadership bid",
+   "summary": "Fetterman mocks Van Hollen for failed Democratic leadership bid KFOX KFOX",
+   "postedDate": "2026-12-02",
+   "source": "County sweep – Vinton – KFOX",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObS1YM19IdEFxem54dXc2VW9CTTI3alZ1N01iY3ZWMGNfdHZGUU9pQXJlUE9tNnFibDBLdkRrZ0E2NHg3VXBpeXdIejVNcjVBcy1lVlVjNDdPcDM2SERZbkdmZVd2aHpLaVUwRVVjYTJ4N1ZpUHY5cGM1aXNESnJIbGxDMEJRM3ZKLUhkM00tSzJ0WTZNbE9xUldUNWc5ek8tX1c0ZmhxeFp2SHk4WXFhMUNJaGZ0ejQtWGhOM3BaYU9kYWgzN2R0cklB?oc=5",
+   "foundDate": "2026-12-04",
+   "auto": true,
+   "unconfirmedLocation": true,
+   "id": "83386c3d4012c9",
+   "firstSeen": "2026-12-04T19:49+00:00"
   }
  ]
 }

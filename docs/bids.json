@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-05T04:58+00:00",
-  "sources": 0,
-  "errors": 0,
-  "newThisRun": 0
+  "lastChecked": "2026-12-05T05:19+00:00",
+  "sources": 73,
+  "errors": 4,
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -867,6 +867,20 @@
    "unconfirmedLocation": true,
    "id": "83386c3d4012c9",
    "firstSeen": "2026-12-04T19:49+00:00"
+  },
+  {
+   "level": "city",
+   "kind": "sale",
+   "category": "fire",
+   "title": "Urbana City Council passed two ordinances on December 1, 2026, including authorization for up to…",
+   "summary": "s are due December 11, 2026. Dec 4, 2026Bid NoticeColumbus Urbana City Council passed two ordinances on December 1, 2026, including authorization for up to $••• in bonds to finance fire truck purchases and approval of an indigent defense agreement. The notice also lists the counc…",
+   "dueDate": "2026-12-11",
+   "source": "NoticeRegistry – Ohio truck notices",
+   "url": "https://www.noticeregistry.com/ohio/notice/ordinance-urbana-348562",
+   "foundDate": "2026-12-05",
+   "auto": true,
+   "id": "18c483b683cbe1",
+   "firstSeen": "2026-12-05T05:19+00:00"
   }
  ]
 }

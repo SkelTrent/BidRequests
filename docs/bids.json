@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-06T02:49+00:00",
+  "lastChecked": "2026-12-06T03:42+00:00",
   "sources": 73,
-  "errors": 30,
-  "newThisRun": 0
+  "errors": 4,
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -896,6 +896,21 @@
    "auto": true,
    "id": "7d0133789a51a8",
    "firstSeen": "2026-12-05T15:26+00:00"
+  },
+  {
+   "agency": "City of Toledo",
+   "level": "city",
+   "kind": "purchase",
+   "category": "dump",
+   "title": "D09 - (1) Snow-Plow for One-Ton Pickup Truck",
+   "summary": "operations. This… Ohio Department of Transportation·OhioD09 - (1) Snow-Plow for One-Ton Pickup Truck Closes 12/18/2026Request for QuotationAutomotive ManufacturingView details This solicitation seeks a single snow‑plow attachment compatible with a 2025 Chevrolet Silverado 3500HD …",
+   "dueDate": "2026-12-18",
+   "source": "BidBanana – Ohio fleet vehicles",
+   "url": "https://bidbanana.com/bid/XqdqBukCEC569hZ9qBt0",
+   "foundDate": "2026-12-06",
+   "auto": true,
+   "id": "c7aff4c9f69884",
+   "firstSeen": "2026-12-06T03:42+00:00"
   }
  ]
 }

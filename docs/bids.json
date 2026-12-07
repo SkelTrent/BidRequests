@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-07T07:00+00:00",
+  "lastChecked": "2026-12-07T08:41+00:00",
   "sources": 73,
-  "errors": 8,
-  "newThisRun": 0
+  "errors": 7,
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -911,6 +911,22 @@
    "auto": true,
    "id": "c7aff4c9f69884",
    "firstSeen": "2026-12-06T03:42+00:00"
+  },
+  {
+   "agency": "Ohio Jackson Township",
+   "level": "township",
+   "kind": "sale",
+   "category": "dump",
+   "title": "A 1993 Chevrolet K3500 dump truck",
+   "summary": "s under Data.Copy URL Showing 1–30 of 31 notices in Ohio Jackson Township is accepting sealed bids for a 1993 Chevrolet K3500 dump truck. Bids will be opened and reviewed at the board meeting on December 15, 2026, at 5:30 p.m.; the board may reject any or all bids. Dec 6, 2026Bid…",
+   "dueDate": "2026-12-15",
+   "dueTime": "5:30 PM",
+   "source": "NoticeRegistry – Ohio truck notices",
+   "url": "https://www.noticeregistry.com/ohio/notice/bid-notice-byesville-348947",
+   "foundDate": "2026-12-07",
+   "auto": true,
+   "id": "de577d8415edfa",
+   "firstSeen": "2026-12-07T08:41+00:00"
   }
  ]
 }

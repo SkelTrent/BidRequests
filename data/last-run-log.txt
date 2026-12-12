@@ -1,113 +1,79 @@
-2026-12-12T18:54+00:00 UTC
-[18:53:22]   0 matches  Google News  (0 items read)
-[18:53:23]   0 matches  Google News  (0 items read)
-[18:53:23]   0 matches  Google News  (0 items read)
-[18:53:23]   0 matches  Google News  (1 items read)
-[18:53:23]   0 matches  Google News  (0 items read)
-[18:53:24]   0 matches  Google News  (0 items read)
-[18:53:24]   0 matches  Google News  (0 items read)
-[18:53:24]   0 matches  Google News  (1 items read)
-[18:53:24]   0 matches  Google News  (4 items read)
-[18:53:25]   0 matches  Google News  (2 items read)
-[18:53:25]   0 matches  Google News  (0 items read)
-[18:53:25]   0 matches  Google News  (0 items read)
-[18:53:25]   0 matches  Google News  (0 items read)
-[18:53:26]   0 matches  Google News  (0 items read)
-[18:53:26]   0 matches  Google News  (0 items read)
-[18:53:26]   0 matches  Google News  (2 items read)
-[18:53:26]   0 matches  Google News  (0 items read)
-[18:53:26]   0 matches  Google News  (0 items read)
-[18:53:27]   0 matches  Web search  (7 items read)
-[18:53:27]   0 matches  Web search  (7 items read)
-[18:53:27]   0 matches  Web search  (7 items read)
-[18:53:27]   0 matches  Web search  (7 items read)
-[18:53:27]   0 matches  Web search  (7 items read)
-[18:53:27]   0 matches  Web search  (7 items read)
-[18:53:27]   0 matches  Web search  (7 items read)
-[18:53:27]   0 matches  Web search  (7 items read)
-[18:53:28]   0 matches  Web search  (10 items read)
-[18:53:28]   0 matches  Web search  (7 items read)
-[18:53:28]   0 matches  Web search  (7 items read)
-[18:53:28]   0 matches  Web search  (7 items read)
-[18:53:28]   0 matches  Web search  (7 items read)
-[18:53:28]   0 matches  Web search  (7 items read)
-[18:53:28]   0 matches  Web search  (7 items read)
-[18:53:28]   0 matches  Web search  (7 items read)
-[18:53:29]   0 matches  Web search  (7 items read)
-[18:53:29]   0 matches  Web search  (7 items read)
-[18:53:29]   0 matches  Web search  (7 items read)
-[18:53:29]   0 matches  Web search  (7 items read)
-[18:53:29]   0 matches  Web search  (10 items read)
-[18:53:29]   0 matches  Web search  (7 items read)
-[18:53:29]   0 matches  Web search  (7 items read)
-[18:53:29]   0 matches  Web search  (7 items read)
-[18:53:29]   0 matches  Web search  (7 items read)
-[18:53:30]   0 matches  Web search  (10 items read)
-[18:53:30]   0 matches  County sweep – Hardin  (1 items read)
-[18:53:30]   0 matches  County sweep – Hardin  (10 items read)
-[18:53:30]   0 matches  County sweep – Harrison  (1 items read)
-[18:53:30]   0 matches  County sweep – Harrison  (10 items read)
-[18:53:31]   0 matches  County sweep – Henry  (0 items read)
-[18:53:31]   0 matches  County sweep – Henry  (10 items read)
-[18:53:31]   0 matches  County sweep – Highland  (1 items read)
-[18:53:31]   0 matches  County sweep – Highland  (10 items read)
-[18:53:31]   0 matches  County sweep – Hocking  (0 items read)
-[18:53:32]   0 matches  County sweep – Hocking  (10 items read)
-[18:53:32]   0 matches  County sweep – Holmes  (0 items read)
-[18:53:32]   0 matches  County sweep – Holmes  (10 items read)
-[18:53:32]   0 matches  County sweep – Huron  (0 items read)
-[18:53:32]   0 matches  County sweep – Huron  (7 items read)
-[18:53:32]   0 matches  County sweep – Jackson  (0 items read)
-[18:53:33]   0 matches  County sweep – Jackson  (6 items read)
-[18:53:33]   1 matches  City of Dayton – Bid Postings  (50 items read)
-[18:53:34]   0 matches  City of Beavercreek – Bid RSS  (50 items read)
-[18:53:34]   0 matches  Beavercreek Township – Bid RSS  (50 items read)
-[18:53:34]   ERR  Reddit search: HTTP Error 404: Not Found
-[18:53:35]   0 matches  Clark County – Bid RSS  (50 items read)
-[18:53:35]   0 matches  Dayton Daily News – Legal Notice to Bid
-[18:53:36]   ERR  Springfield News-Sun – Legal Notice to Bid: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.
+2026-12-12T20:14+00:00 UTC
+[20:13:57]   0 matches  Google News  (0 items read)
+[20:13:57]   0 matches  Google News  (0 items read)
+[20:13:57]   0 matches  Google News  (0 items read)
+[20:13:57]   0 matches  Google News  (1 items read)
+[20:13:58]   0 matches  Google News  (0 items read)
+[20:13:58]   0 matches  Google News  (0 items read)
+[20:13:58]   0 matches  Google News  (0 items read)
+[20:13:58]   0 matches  Google News  (1 items read)
+[20:13:59]   0 matches  Google News  (4 items read)
+[20:13:59]   0 matches  Google News  (2 items read)
+[20:13:59]   0 matches  Google News  (0 items read)
+[20:13:59]   0 matches  Google News  (0 items read)
+[20:14:00]   0 matches  Google News  (0 items read)
+[20:14:00]   0 matches  Google News  (0 items read)
+[20:14:00]   0 matches  Google News  (0 items read)
+[20:14:01]   0 matches  Google News  (3 items read)
+[20:14:01]   0 matches  Google News  (0 items read)
+[20:14:01]   0 matches  Google News  (0 items read)
+[20:14:01]   0 matches  County sweep – Jefferson  (0 items read)
+[20:14:01]   0 matches  County sweep – Knox  (0 items read)
+[20:14:02]   0 matches  County sweep – Lake  (4 items read)
+[20:14:02]   0 matches  County sweep – Lawrence  (0 items read)
+[20:14:02]   0 matches  County sweep – Licking  (0 items read)
+[20:14:02]   0 matches  County sweep – Logan  (2 items read)
+[20:14:03]   0 matches  County sweep – Lorain  (0 items read)
+[20:14:03]   0 matches  County sweep – Lucas  (0 items read)
+[20:14:03]   1 matches  City of Dayton – Bid Postings  (50 items read)
+[20:14:04]   0 matches  City of Beavercreek – Bid RSS  (50 items read)
+[20:14:05]   0 matches  Beavercreek Township – Bid RSS  (50 items read)
+[20:14:05]   ERR  Reddit search: HTTP Error 404: Not Found
+[20:14:05]   0 matches  Clark County – Bid RSS  (50 items read)
+[20:14:06]   0 matches  Dayton Daily News – Legal Notice to Bid
+[20:14:08]   ERR  Springfield News-Sun – Legal Notice to Bid: HTTP Error 301: The HTTP server returned a redirect error that would lead to an infinite loop.
 The last 30x error message was:
 Moved Permanently
-[18:53:37]   0 matches  Public Notices Ohio (statewide)
-[18:53:37]  20 matches  BidBanana – Ohio fleet vehicles
-[18:53:37]   0 matches  City of Cleveland – Invitations to Bid
-[18:53:38]   0 matches  City of Dayton – Bids page
-[18:53:39]   0 matches  Milan Township
-[18:53:39]   3 matches  York Township (Fulton Co.)
-[18:53:39]   2 matches  Island Creek Township
-[18:53:40]   ERR  West Chester Township: HTTP Error 403: Forbidden
-[18:53:41]   0 matches  Springfield Township (Lucas Co.)
-[18:53:42]   0 matches  Providence Township
-[18:53:42]   0 matches  Painesville Township
-[18:53:43]   0 matches  Claridon Township
-[18:53:45]   0 matches  Stokes Township
-[18:53:46]   0 matches  Prairie Township
-[18:53:47]   0 matches  Jackson Township (Montgomery Co.)
-[18:53:47]   0 matches  Liberty Township (Licking Co.)
-[18:53:48]   0 matches  Toledo Legal News – Notices to Bid
-[18:53:48]   0 matches  The Daily Standard (Celina) – Bid notices
-[18:53:48]   0 matches  Mount Vernon News – Public notices
-[18:53:49]   0 matches  City of Mentor
-[18:53:49]  24 matches  City of Lima – Purchasing
-[18:53:50]   0 matches  City of Beavercreek – Bids
-[18:53:52]   0 matches  Beavercreek Township – Bids
-[18:53:52]   0 matches  Randolph Township (Portage Co.)
-[18:53:52]   2 matches  Jackson Township (Franklin Co.)
-[18:53:53]   0 matches  Huron County Engineer – Bids
-[18:53:53]   0 matches  Jackson County – Bids
-[18:53:53]   7 matches  Allen County Commissioners – Legal notices
-[18:53:54]   0 matches  Franklin County – Bids
-[18:53:54]  33 matches  NoticeRegistry – Ohio truck notices
-[18:53:54]   0 matches  NoticeRegistry – Ohio bid notices
-[18:53:56]   0 matches  Ohio Township Association – For Sale
-[18:53:57]   0 matches  Clark County – Bids
-[18:53:57]   0 matches  Fairfield County – Bids
-[18:53:59]   0 matches  Harrison County Engineer – Bids
-[18:54:00]   0 matches  City of Troy – Bid Express
-[18:54:01]   7 matches  Ohio Turnpike – Bid invitations
-[18:54:02]   ERR  Montgomery County – Bids: HTTP Error 403: Forbidden
-[18:54:03] 166 matches  Cincinnati – Business opportunities
-[18:54:04]   1 matches  BidBanana – Ohio (all)
-[18:54:04]   portals: read 0 of 1 OpenGov/Bonfire agencies
-[18:54:04]   0 matches  OpenGov / Bonfire portals
-[18:54:04] Done: 0 new, 56 total, 4 source errors
+[20:14:08]   0 matches  Public Notices Ohio (statewide)
+[20:14:09]  20 matches  BidBanana – Ohio fleet vehicles
+[20:14:10]   0 matches  City of Cleveland – Invitations to Bid
+[20:14:10]   0 matches  City of Dayton – Bids page
+[20:14:11]   0 matches  Milan Township
+[20:14:11]   3 matches  York Township (Fulton Co.)
+[20:14:12]   2 matches  Island Creek Township
+[20:14:12]   ERR  West Chester Township: HTTP Error 403: Forbidden
+[20:14:14]   0 matches  Springfield Township (Lucas Co.)
+[20:14:15]   0 matches  Providence Township
+[20:14:15]   0 matches  Painesville Township
+[20:14:16]   0 matches  Claridon Township
+[20:14:18]   0 matches  Stokes Township
+[20:14:19]   0 matches  Prairie Township
+[20:14:21]   0 matches  Jackson Township (Montgomery Co.)
+[20:14:21]   0 matches  Liberty Township (Licking Co.)
+[20:14:22]   0 matches  Toledo Legal News – Notices to Bid
+[20:14:22]   0 matches  The Daily Standard (Celina) – Bid notices
+[20:14:23]   0 matches  Mount Vernon News – Public notices
+[20:14:23]   0 matches  City of Mentor
+[20:14:24]  24 matches  City of Lima – Purchasing
+[20:14:25]   0 matches  City of Beavercreek – Bids
+[20:14:26]   0 matches  Beavercreek Township – Bids
+[20:14:28]   0 matches  Randolph Township (Portage Co.)
+[20:14:29]   2 matches  Jackson Township (Franklin Co.)
+[20:14:30]   0 matches  Huron County Engineer – Bids
+[20:14:30]   0 matches  Jackson County – Bids
+[20:14:31]   7 matches  Allen County Commissioners – Legal notices
+[20:14:31]   0 matches  Franklin County – Bids
+[20:14:31]  33 matches  NoticeRegistry – Ohio truck notices
+[20:14:32]   0 matches  NoticeRegistry – Ohio bid notices
+[20:14:33]   0 matches  Ohio Township Association – For Sale
+[20:14:34]   0 matches  Clark County – Bids
+[20:14:34]   0 matches  Fairfield County – Bids
+[20:14:36]   0 matches  Harrison County Engineer – Bids
+[20:14:37]   0 matches  City of Troy – Bid Express
+[20:14:39]   7 matches  Ohio Turnpike – Bid invitations
+[20:14:39]   ERR  Montgomery County – Bids: HTTP Error 403: Forbidden
+[20:14:41] 166 matches  Cincinnati – Business opportunities
+[20:14:42]   1 matches  BidBanana – Ohio (all)
+[20:14:42]   portals: read 0 of 1 OpenGov/Bonfire agencies
+[20:14:42]   0 matches  OpenGov / Bonfire portals
+[20:14:42] Done: 0 new, 56 total, 4 source errors

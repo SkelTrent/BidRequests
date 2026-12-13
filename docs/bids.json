@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-13T00:49+00:00",
+  "lastChecked": "2026-12-13T02:35+00:00",
   "sources": 73,
   "errors": 4,
-  "newThisRun": 0
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -927,6 +927,21 @@
    "auto": true,
    "id": "de577d8415edfa",
    "firstSeen": "2026-12-07T08:41+00:00"
+  },
+  {
+   "level": "other",
+   "kind": "purchase",
+   "category": "other",
+   "title": "Sask. man loses bid to keep truck used in fatal RCMP shooting",
+   "summary": "Sask. man loses bid to keep truck used in fatal RCMP shooting CTV News CTV News",
+   "postedDate": "2026-12-04",
+   "source": "Google News – CTV News",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNekRQOU1vZV85bGFKMFE3QmJSSmRXZC04V0xueHNOQm9NTHpZV0JpSkdPVDdoU2thWTY2aG9rc0txN01zdEszX0JlbjRxdGdEZ1Q1YWVGRFBFN1VTV3lYTzQ1T1pmcWpsR3dnQy1BYjBHWjlxT09SYmJhVUthY3dnWDBjanYxQkV3NXVic2M2VzFyX2FLdWt0aERfRzc5UE9kU2xBZA?oc=5",
+   "foundDate": "2026-12-13",
+   "auto": true,
+   "unconfirmedLocation": true,
+   "id": "fbf4c6ae03afaa",
+   "firstSeen": "2026-12-13T02:35+00:00"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastChecked": "2026-12-14T15:26+00:00",
+  "lastChecked": "2026-12-14T17:05+00:00",
   "sources": 73,
-  "errors": 7,
+  "errors": 5,
   "newThisRun": 1
  },
  "bids": [
@@ -958,6 +958,23 @@
    "auto": true,
    "id": "af22a954208447",
    "firstSeen": "2026-12-14T15:26+00:00"
+  },
+  {
+   "agency": "Sandusky County Board of Commissioners",
+   "level": "county",
+   "county": "Sandusky",
+   "kind": "purchase",
+   "category": "utility",
+   "title": "The Sandusky County Board of Commissioners is seeking sealed proposals to purchase one pre-owned…",
+   "summary": "s under Data.Copy URL Showing 1–30 of 32 notices in Ohio The Sandusky County Board of Commissioners is seeking sealed proposals to purchase one pre-owned bucket truck. Bids are due by December 29, 2026, at 10:45 AM, when they will be publicly opened and read. Dec 14, 2026Bid Noti…",
+   "dueDate": "2026-12-29",
+   "dueTime": "10:45 AM",
+   "source": "NoticeRegistry – Ohio truck notices",
+   "url": "https://www.noticeregistry.com/ohio/notice/bid-notice-fremont-351038",
+   "foundDate": "2026-12-14",
+   "auto": true,
+   "id": "72b183d1092de8",
+   "firstSeen": "2026-12-14T17:05+00:00"
   }
  ]
 }

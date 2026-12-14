@@ -936,6 +936,22 @@
    "unconfirmedLocation": true,
    "id": "fbf4c6ae03afaa",
    "firstSeen": "2026-12-13T02:35+00:00"
+  },
+  {
+   "agency": "Monroe County Engineer",
+   "level": "county",
+   "county": "Monroe",
+   "kind": "purchase",
+   "category": "dump",
+   "title": "Monroe County is accepting sealed bids for six used trucks, including dump trucks, pickups, and a…",
+   "summary": "be opened publicly. Dec 14, 2026Bid NoticeNew Philadelphia Monroe County is accepting sealed bids for six used trucks, including dump trucks, pickups, and a flatbed truck. Proposals are due by 1:00 p.m. on December 29, 2026, at the Monroe County Engineer's office in Woodsfield. D…",
+   "dueDate": "2026-12-14",
+   "source": "NoticeRegistry – Ohio truck notices",
+   "url": "https://www.noticeregistry.com/ohio/notice/bid-notice-woodsfield-350077",
+   "foundDate": "2026-12-14",
+   "auto": true,
+   "id": "af22a954208447",
+   "firstSeen": "2026-12-14T15:26+00:00"
   }
  ]
 }

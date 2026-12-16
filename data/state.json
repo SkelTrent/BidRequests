@@ -1,15 +1,15 @@
 {
- "run_n": 608,
- "sweep_pos": 24,
+ "run_n": 609,
+ "sweep_pos": 32,
  "last_sweep": [
-  "Crawford",
-  "Cuyahoga",
-  "Darke",
-  "Defiance",
-  "Delaware",
-  "Erie",
-  "Fairfield",
-  "Fayette"
+  "Franklin",
+  "Fulton",
+  "Gallia",
+  "Geauga",
+  "Greene",
+  "Guernsey",
+  "Hamilton",
+  "Hancock"
  ],
  "discovered_feeds": {},
  "last_discovery": "2026-12-16",

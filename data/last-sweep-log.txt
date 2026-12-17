@@ -1,5 +1,10 @@
-2026-12-16T04:41+00:00 UTC
-[04:41:26]   watched 2589 pages (1037 changed, 181 unreachable) of 2589 pages on 1653 agency sites
-[04:41:26]   statewide sweep finished in 156 s
-[04:41:26]   1 matches  Agency websites (statewide)
-[04:41:26] Done: 0 new, 59 total, 0 source errors
+2026-12-17T04:42+00:00 UTC
+[04:39:02]   directory: Wikidata returned 2367 rows
+[04:39:03]   directory: 2359 Ohio townships, cities and villages (5 new)
+[04:39:04]   websites: looked up 5, found 3
+[04:39:08]   websites: tried address patterns for 2 places, found 2
+[04:39:12]   bid pages: scanned 5 sites
+[04:42:49]   watched 2592 pages (994 changed, 170 unreachable) of 2592 pages on 1656 agency sites
+[04:42:49]   statewide sweep finished in 225 s
+[04:42:49]   0 matches  Agency websites (statewide)
+[04:42:49] Done: 0 new, 64 total, 0 source errors

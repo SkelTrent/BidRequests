@@ -1,5 +1,5 @@
 {
- "built": "2026-11-17",
+ "built": "2026-12-17",
  "agencies": {
   "lawrence-township-washington": {
    "name": "Lawrence Township",
@@ -32183,6 +32183,70 @@
    "added": "2026-11-17",
    "guessed": "2026-11-17",
    "websiteTried": "2026-11-21"
+  },
+  "holgate-henry": {
+   "name": "Holgate",
+   "county": "Henry",
+   "added": "2026-12-17",
+   "level": "city",
+   "display": "Village of Holgate",
+   "websiteTried": "2026-12-17",
+   "guessed": "2026-12-17",
+   "website": "https://www.holgateohio.com",
+   "websiteFrom": "guess",
+   "watch": [
+    "https://www.holgateohio.com"
+   ]
+  },
+  "hamler-henry": {
+   "name": "Hamler",
+   "county": "Henry",
+   "added": "2026-12-17",
+   "level": "city",
+   "display": "Village of Hamler",
+   "websiteTried": "2026-12-17",
+   "guessed": "2026-12-17",
+   "website": "https://hamlerohio.com",
+   "websiteFrom": "guess",
+   "watch": [
+    "https://hamlerohio.com/village-news"
+   ]
+  },
+  "mentor-township-lake": {
+   "name": "Mentor Township",
+   "county": "Lake",
+   "added": "2026-12-17",
+   "level": "township",
+   "websiteTried": "2026-12-17",
+   "website": "https://www.merriam-webster.com/dictionary/mentor",
+   "websiteFrom": "search",
+   "siteErrors": 1,
+   "lastError": "HTTP Error 403: Forbidden"
+  },
+  "ney-defiance": {
+   "name": "Ney",
+   "county": "Defiance",
+   "added": "2026-12-17",
+   "level": "city",
+   "display": "Village of Ney",
+   "websiteTried": "2026-12-17",
+   "website": "https://worldinstruments.org/instruments/ney",
+   "websiteFrom": "search",
+   "siteErrors": 1,
+   "lastError": "HTTP Error 403: Forbidden"
+  },
+  "chatfield-crawford": {
+   "name": "Chatfield",
+   "county": "Crawford",
+   "added": "2026-12-17",
+   "level": "city",
+   "display": "Village of Chatfield",
+   "websiteTried": "2026-12-17",
+   "website": "https://chatfieldpower.com",
+   "websiteFrom": "search",
+   "watch": [
+    "https://chatfieldpower.com"
+   ]
   }
  }
 }

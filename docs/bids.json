@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-17T01:39+00:00",
+  "lastChecked": "2026-12-17T02:24+00:00",
   "sources": 73,
-  "errors": 6,
-  "newThisRun": 0
+  "errors": 11,
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -975,6 +975,22 @@
    "auto": true,
    "id": "72b183d1092de8",
    "firstSeen": "2026-12-14T17:05+00:00"
+  },
+  {
+   "level": "other",
+   "county": "Erie",
+   "kind": "purchase",
+   "category": "fire",
+   "title": "No competitive bids, no council input: Buffalo’s $31M fire truck deal draws scrutiny",
+   "summary": "No competitive bids, no council input: Buffalo’s $31M fire truck deal draws scrutiny WIVB News 4 WIVB News 4",
+   "postedDate": "2026-12-17",
+   "source": "County sweep – Erie – WIVB News 4",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLTVUcjJ5bTFLeDlYWDI4NFUwNERCRkZUaFpWYnFiX2M0STZlald4dUlaSTdWUTJTYTVxOGR5bWdvZ21jUk15OW8yd1VldW02UWc5OGNvX2pQR1VrbFZxSVZpZ19LM2N2MjM0QzFnT2MwWG40Q3VBNlNsS1hRd25FVGFZWlZiLU5NNFo4dExkRmhyTTVjSkVNT21jMUJ3bldkRUNWM3A0UTNubEZJQ3cySVpPNUNyYW1jZ1HSAb8BQVVfeXFMUGlzVGZvT0U4V29SOGVEZ1N1aVFsRFBQc2pzaFh1MzQ5UU9fTUNnRlpIVnV4ZGJJaU9yaTJXbUZmbXhxd0lMWmIzZWFSQ1Bub2dUNmRaOGQxOUxsSjdkMGxGOXhBd2l6b21BSGVCY0M2NnNIdFZaQ240R0M4OExnNlkxN3R2LWxWRmZ5TXl1Q2ZhMnAzNnZ6WUUzdGhuMUVSOFp4VU9NUUlVQXdmUlpHckctR29IOWZhbkktTjBjWVU?oc=5",
+   "foundDate": "2026-12-17",
+   "auto": true,
+   "unconfirmedLocation": true,
+   "id": "2294b635cfe7ca",
+   "firstSeen": "2026-12-17T02:24+00:00"
   }
  ]
 }

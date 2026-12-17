@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-17T02:24+00:00",
+  "lastChecked": "2026-12-17T03:09+00:00",
   "sources": 73,
-  "errors": 11,
-  "newThisRun": 1
+  "errors": 6,
+  "newThisRun": 2
  },
  "bids": [
   {
@@ -991,6 +991,40 @@
    "unconfirmedLocation": true,
    "id": "2294b635cfe7ca",
    "firstSeen": "2026-12-17T02:24+00:00"
+  },
+  {
+   "level": "other",
+   "kind": "purchase",
+   "category": "dump",
+   "title": "044-27 Truck Tractor Conventional Cab Tandem Axle",
+   "summary": "upply three brand‑new 2026 Chevrolet Silverado… Ohio·Ohio044-27 Truck Tractor Conventional Cab Tandem Axle Closes 1/7/2027Invitation for BidAutomotive ManufacturingView details The Ohio procurement office is seeking bids to establish a term contract for both new and used truck tr…",
+   "specs": [
+    "Tandem Axle"
+   ],
+   "dueDate": "2027-01-07",
+   "source": "BidBanana – Ohio fleet vehicles",
+   "url": "https://bidbanana.com/bid/yzBob5f77Msfh5IA8jUH",
+   "foundDate": "2026-12-17",
+   "auto": true,
+   "id": "1290d5fd942344",
+   "firstSeen": "2026-12-17T03:09+00:00"
+  },
+  {
+   "level": "state",
+   "kind": "purchase",
+   "category": "pickup",
+   "title": "PWC N. Construction Three Norstar Truck beds",
+   "summary": "ional cabs and… Ohio Department of Natural Resources·OhioPWC N. Construction Three Norstar Truck beds Closes 1/8/2027Request for QuotationAutomotive ManufacturingView details North Construction requires the installation of three Norstar SD truck beds onto recently purchased 2027 …",
+   "specs": [
+    "F450 60"
+   ],
+   "dueDate": "2027-01-08",
+   "source": "BidBanana – Ohio fleet vehicles",
+   "url": "https://bidbanana.com/bid/fIt4UjgTmfwIqrxsyb8Y",
+   "foundDate": "2026-12-17",
+   "auto": true,
+   "id": "537a17166cf37e",
+   "firstSeen": "2026-12-17T03:09+00:00"
   }
  ]
 }

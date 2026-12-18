@@ -32220,7 +32220,7 @@
    "websiteTried": "2026-12-17",
    "website": "https://www.merriam-webster.com/dictionary/mentor",
    "websiteFrom": "search",
-   "siteErrors": 1,
+   "siteErrors": 2,
    "lastError": "HTTP Error 403: Forbidden"
   },
   "ney-defiance": {
@@ -32232,7 +32232,7 @@
    "websiteTried": "2026-12-17",
    "website": "https://worldinstruments.org/instruments/ney",
    "websiteFrom": "search",
-   "siteErrors": 1,
+   "siteErrors": 2,
    "lastError": "HTTP Error 403: Forbidden"
   },
   "chatfield-crawford": {

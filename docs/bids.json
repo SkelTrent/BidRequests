@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-21T11:36+00:00",
-  "sources": 0,
-  "errors": 0,
-  "newThisRun": 0
+  "lastChecked": "2026-12-21T19:22+00:00",
+  "sources": 73,
+  "errors": 4,
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -1054,6 +1054,23 @@
    "auto": true,
    "id": "9cff5fe56e709b",
    "firstSeen": "2026-12-17T03:48+00:00"
+  },
+  {
+   "level": "other",
+   "kind": "purchase",
+   "category": "pickup",
+   "title": "111-27 CV2X Connected Vehicle Equipment",
+   "summary": "y purchased 2027 Ford F450 60‑foot cab‑to‑axle… Ohio·Ohio111-27 CV2X Connected Vehicle Equipment Closes 1/19/2027Invitation for BidAutomotive ManufacturingView details This Invitation to Bid seeks suppliers for a variety of parts, components, services, and applications that suppo…",
+   "specs": [
+    "F450 60"
+   ],
+   "dueDate": "2027-01-19",
+   "source": "BidBanana – Ohio fleet vehicles",
+   "url": "https://bidbanana.com/bid/aghCBNIgulk8fBDNRfrO",
+   "foundDate": "2026-12-21",
+   "auto": true,
+   "id": "1be3b60e5f8f52",
+   "firstSeen": "2026-12-21T19:22+00:00"
   }
  ]
 }

@@ -1,8 +1,8 @@
 {
  "meta": {
-  "lastChecked": "2026-12-21T19:22+00:00",
-  "sources": 73,
-  "errors": 4,
+  "lastChecked": "2026-12-22T01:43+00:00",
+  "sources": 107,
+  "errors": 5,
   "newThisRun": 1
  },
  "bids": [
@@ -1071,6 +1071,22 @@
    "auto": true,
    "id": "1be3b60e5f8f52",
    "firstSeen": "2026-12-21T19:22+00:00"
+  },
+  {
+   "agency": "Sonoma County",
+   "level": "county",
+   "kind": "purchase",
+   "category": "fire",
+   "title": "Sonoma County to seek bidders for new ambulance contract amid strife with current operator",
+   "summary": "Sonoma County to seek bidders for new ambulance contract amid strife with current operator The Press Democrat The Press Democrat",
+   "postedDate": "2026-12-22",
+   "source": "Google News – The Press Democrat",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNREktMkpYbFA3d2o1QW5qN2NveVNCSzNpMG1JdXZaVU9PNWRJLWZMSU5tREhJT1I5TjJkc2ItWTRSc3kyN2x5Xy1QX2lVbWxZZUk5ZlBWdHY2WjVFN1NBOE85X2ZmMkFNZXo1V0dsMWpwTmVxLWRMa3lVX3BiU0dYYUtuLVRpNVJPS0JwZ3A5SzFSaVVWczk3aURVWDBOS21TNTZkZ25sU1AwQ0Z2WnRrR19vMEptb0VEZ0xoUHk3QzN0QjI3SE4tY0lXenQ?oc=5",
+   "foundDate": "2026-12-22",
+   "auto": true,
+   "unconfirmedLocation": true,
+   "id": "ce65bdf28a6352",
+   "firstSeen": "2026-12-22T01:43+00:00"
   }
  ]
 }

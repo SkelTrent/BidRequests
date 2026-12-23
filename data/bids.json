@@ -1081,6 +1081,21 @@
    "unconfirmedLocation": true,
    "id": "ce65bdf28a6352",
    "firstSeen": "2026-12-22T01:43+00:00"
+  },
+  {
+   "agency": "Village of Mingo Junction",
+   "level": "city",
+   "kind": "purchase",
+   "category": "fire",
+   "title": "The Village of Mingo Junction is soliciting bids for its 1992 Deluge Pumper fire truck…",
+   "summary": "s match. Clear NoticePublishedKindWhat is aheadWorkspace The Village of Mingo Junction is soliciting bids for its 1992 Deluge Pumper fire truck… Dec 23 Bid Notice Add New Philadelphia City Council published summaries of legislation passed on December 14… Dec 21 Ordinance Add Bava…",
+   "dueDate": "2027-01-15",
+   "source": "NoticeRegistry – Ohio truck notices",
+   "url": "https://www.noticeregistry.com/ohio/notice/bid-notice-mingo-junction-353674",
+   "foundDate": "2026-12-23",
+   "auto": true,
+   "id": "182478f25c32f6",
+   "firstSeen": "2026-12-23T15:13+00:00"
   }
  ]
 }

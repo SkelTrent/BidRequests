@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-25T00:30+00:00",
-  "sources": 107,
+  "lastChecked": "2026-12-25T06:51+00:00",
+  "sources": 73,
   "errors": 5,
-  "newThisRun": 0
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -1102,6 +1102,23 @@
    "auto": true,
    "id": "182478f25c32f6",
    "firstSeen": "2026-12-23T15:13+00:00"
+  },
+  {
+   "level": "other",
+   "kind": "purchase",
+   "category": "dump",
+   "title": "OPI VEHICLE MODIFICATION SHOP STEEL",
+   "summary": "upply three brand‑new 2026 Chevrolet Silverado… Ohio·OhioOPI VEHICLE MODIFICATION SHOP STEEL Closes 1/6/2027Request for QuotationAutomotive ManufacturingView details This solicitation seeks a qualified vendor to provide steel shop modifications for OPI‑managed vehicles. The work …",
+   "specs": [
+    "Tandem Axle"
+   ],
+   "dueDate": "2027-01-06",
+   "source": "BidBanana – Ohio fleet vehicles",
+   "url": "https://bidbanana.com/bid/wpI7yC3t0WIflXzOictn",
+   "foundDate": "2026-12-25",
+   "auto": true,
+   "id": "65ab69a35874b4",
+   "firstSeen": "2026-12-25T06:51+00:00"
   }
  ]
 }

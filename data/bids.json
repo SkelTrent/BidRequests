@@ -1113,6 +1113,25 @@
    "auto": true,
    "id": "65ab69a35874b4",
    "firstSeen": "2026-12-25T06:51+00:00"
+  },
+  {
+   "level": "other",
+   "kind": "purchase",
+   "category": "fire",
+   "title": "📢 Skowhegan seeks bids for new 4x4 fire utility truck by Jan 5",
+   "summary": "📢 Skowhegan seeks bids for new 4x4 fire utility truck by Jan 5 NewsBreak: Local News & Alerts NewsBreak: Local News & Alerts",
+   "specs": [
+    "4x4"
+   ],
+   "postedDate": "2026-12-16",
+   "dueDate": "2027-01-05",
+   "source": "Google News – NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQX0sxRkxNYXptOHFxNmxEX0MwQWlDYnlOTXJIczBreDIydmhtcTEzUEhkbjVqa2JnazYzUm1Oc2s1dzVwa29ncWlGSjhEektKQ3E1N1N2T0ZkclVhSnZSeV9JVV92TENhYkZhREdYX1BqTWdLNjMwS1J2a0xLNHRxOHNadjk5OVpRY213Mm5YWFVYNzBseHgxb3Z1QnlnLWg5RlZCVlZlMnNmRjFHbG1UQk1GMEVwWHNsTmxITmpQbGxJc3VVdk9HelNieVlDa1Bs?oc=5",
+   "foundDate": "2026-12-28",
+   "auto": true,
+   "unconfirmedLocation": true,
+   "id": "8e539510306119",
+   "firstSeen": "2026-12-28T02:09+00:00"
   }
  ]
 }

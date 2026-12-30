@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-29T23:53+00:00",
-  "sources": 107,
+  "lastChecked": "2026-12-30T04:34+00:00",
+  "sources": 73,
   "errors": 5,
-  "newThisRun": 0
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -1138,6 +1138,21 @@
    "unconfirmedLocation": true,
    "id": "8e539510306119",
    "firstSeen": "2026-12-28T02:09+00:00"
+  },
+  {
+   "agency": "City of Columbus",
+   "level": "city",
+   "kind": "purchase",
+   "category": "equipment",
+   "title": "RFQ034257 - Pre-Owned Vehicles UTC",
+   "summary": "ified contractor to provide an… The City of Columbus·OhioRFQ034257 - Pre-Owned Vehicles UTC Closes 1/21/2027Request for QuotationWholesaleView details The City of Columbus is seeking a vendor to provide a Universal Term Contract (UTC) for the as‑needed purchase of pre‑owned passe…",
+   "dueDate": "2027-01-21",
+   "source": "BidBanana – Ohio (all)",
+   "url": "https://bidbanana.com/bid/haFLmGG1Zrl5GpmCVAwv",
+   "foundDate": "2026-12-30",
+   "auto": true,
+   "id": "3304e0dc0995a6",
+   "firstSeen": "2026-12-30T04:34+00:00"
   }
  ]
 }

@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2026-12-30T12:17+00:00",
+  "lastChecked": "2026-12-30T19:48+00:00",
   "sources": 73,
-  "errors": 6,
-  "newThisRun": 0
+  "errors": 5,
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -1153,6 +1153,22 @@
    "auto": true,
    "id": "3304e0dc0995a6",
    "firstSeen": "2026-12-30T04:34+00:00"
+  },
+  {
+   "agency": "Boyle County",
+   "level": "county",
+   "kind": "purchase",
+   "category": "fire",
+   "title": "Boyle County seeks bids for new fire engine",
+   "summary": "Boyle County seeks bids for new fire engine NewsBreak: Local News & Alerts NewsBreak: Local News & Alerts",
+   "postedDate": "2026-12-29",
+   "source": "Google News – NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOZmRCYnRSWXc0NnBIeHZEMXNJdF9FNDU0YjZwYjhySkJ3b3Q4cDllTVRTT19ndVMzRlhrOW1ENVhQWndlbkxZR0lER2NTSkE0c3dpdmVEX3NBWW16dVJwX1JENnlQemVFOFhNOEtSYVRqUjJlekcwLVBYNTZ6Nl93elpiQTBYVWRaaTBxTzREcC1BX1JLNnhFRmFKRTZhUTViWHF2SjVManVGUmIyeFZyaWpCVFY?oc=5",
+   "foundDate": "2026-12-30",
+   "auto": true,
+   "unconfirmedLocation": true,
+   "id": "37373454f32e32",
+   "firstSeen": "2026-12-30T19:48+00:00"
   }
  ]
 }

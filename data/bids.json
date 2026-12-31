@@ -1163,6 +1163,23 @@
    "unconfirmedLocation": true,
    "id": "37373454f32e32",
    "firstSeen": "2026-12-30T19:48+00:00"
+  },
+  {
+   "agency": "City of Jackson",
+   "level": "city",
+   "county": "Jackson",
+   "kind": "purchase",
+   "category": "pickup",
+   "title": "Scrap Material Request for Bid",
+   "summary": "The City of Jackson is accepting bids for the pickup and purchase of scrap metal, including aluminum, brass, copper, scrap steel and digital residential power meters. The contract will run January 1, 2027, through December 31, 2027. The successful bidder must provide containers f…",
+   "dueDate": "2027-01-19",
+   "dueTime": "10:00 AM",
+   "source": "City of Jackson website",
+   "url": "https://www.jacksonohio.us/how_do_i/view_current_project_bids.php#25d3676784e1dc",
+   "foundDate": "2026-12-31",
+   "auto": true,
+   "id": "5067ebd1cded89",
+   "firstSeen": "2026-12-31T12:00+00:00"
   }
  ]
 }

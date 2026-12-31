@@ -1180,6 +1180,21 @@
    "auto": true,
    "id": "5067ebd1cded89",
    "firstSeen": "2026-12-31T12:00+00:00"
+  },
+  {
+   "level": "other",
+   "kind": "purchase",
+   "category": "pickup",
+   "title": "REQUEST FOR BIDS - Pickup — Legal Notice",
+   "summary": "REQUEST FOR BIDS - Pickup — Legal Notice WV News WV News",
+   "postedDate": "2026-12-31",
+   "source": "Google News – WV News",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zdWNPZ2VqckJYbGt5ZHlxb28zYlc2cTg3UTh0MV95N3FNRGZlTEtkc0tOckFiNGQyeENUa1laZzYzTnI0RkxVSVVyM2ZJaE1qR25ybktyeDBrdWp6ZXFBNm9GV3U2dFZHWFh1ZQ?oc=5",
+   "foundDate": "2026-12-31",
+   "auto": true,
+   "unconfirmedLocation": true,
+   "id": "214eb9d127ec61",
+   "firstSeen": "2026-12-31T21:34+00:00"
   }
  ]
 }

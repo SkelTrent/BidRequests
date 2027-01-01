@@ -1,9 +1,9 @@
 {
  "meta": {
-  "lastChecked": "2027-01-01T17:46+00:00",
+  "lastChecked": "2027-01-01T23:08+00:00",
   "sources": 73,
-  "errors": 10,
-  "newThisRun": 0
+  "errors": 5,
+  "newThisRun": 1
  },
  "bids": [
   {
@@ -1201,6 +1201,21 @@
    "unconfirmedLocation": true,
    "id": "214eb9d127ec61",
    "firstSeen": "2026-12-31T21:34+00:00"
+  },
+  {
+   "level": "county",
+   "kind": "purchase",
+   "category": "pickup",
+   "title": "County Board to consider pickup truck bids for Region 51",
+   "summary": "County Board to consider pickup truck bids for Region 51 Wahoo Newspaper Wahoo Newspaper",
+   "postedDate": "2027-01-01",
+   "source": "Google News – Wahoo Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdzhJVmFOeS1xMWVDNDFQTlNNWEFQRE1XeUJPTlAxMUgyYmdXVVBqd3pucTd5RXdKcUVrbVRTdGFwenNRaTM1V1JlYjZ3M0tNSkVETzBQaGhaOGI1RlhzbGluNTUxWHpKcGdzcVB4ZEhoVGMwUmItb2w3a3ZKZWZ1R2dDTGh3cTZkblJNeVp4OWEtbzRCUVdjSnB3cjdWRDUwT0RnMENtc19IelhpWG1qZVp3?oc=5",
+   "foundDate": "2027-01-01",
+   "auto": true,
+   "unconfirmedLocation": true,
+   "id": "2d1f544ff64752",
+   "firstSeen": "2027-01-01T23:08+00:00"
   }
  ]
 }
